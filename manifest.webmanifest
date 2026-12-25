@@ -1,0 +1,9 @@
+{
+  "name":"CHESS AI PRO",
+  "short_name":"Chess AI",
+  "start_url":"./",
+  "display":"standalone",
+  "background_color":"#101713",
+  "theme_color":"#101713",
+  "description":"Ứng dụng học tập và phân tích cờ vua"
+}
